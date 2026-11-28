@@ -1,0 +1,20 @@
+{
+  "name": "ultimate-brother-birthday-surprise",
+  "version": "1.0.0",
+  "description": "Midnight Luxury Birthday Surprise Website for my beloved brother (December 4)",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "serve": "node server.js"
+  },
+  "keywords": [
+    "birthday-surprise",
+    "brother-birthday",
+    "luxury-celebration",
+    "interactive-cake",
+    "framer-motion-css"
+  ],
+  "author": "Antigravity",
+  "license": "MIT"
+}
+

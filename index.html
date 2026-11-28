@@ -1,0 +1,700 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Happy Birthday, Naveen! 🎂 | Royal Midnight Neon Celebration</title>
+  <meta name="description" content="A spectacular, immersive and cinematic Royal Midnight Neon birthday celebration for Naveen.">
+
+  <!-- Google Fonts: Playfair Display & Poppins -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;0,800;0,900;1,600;1,700&family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Lucide Icons -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+
+  <!-- Main Royal Midnight CSS -->
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+  <!-- ========================================== -->
+  <!-- FULLSCREEN BACKGROUND CELEBRATION CANVASES -->
+  <!-- ========================================== -->
+  <canvas id="fireworks-canvas"></canvas>
+  <canvas id="particles-canvas"></canvas>
+
+  <!-- ========================================== -->
+  <!-- ROYAL MIDNIGHT AMBIENT NEON SYSTEM         -->
+  <!-- ========================================== -->
+  <div class="neon-ambient-system">
+    <div class="neon-aurora-wave neon-wave-1"></div>
+    <div class="neon-aurora-wave neon-wave-2"></div>
+    <div class="neon-ambient-orb orb-purple"></div>
+    <div class="neon-ambient-orb orb-blue"></div>
+    <div class="neon-ambient-orb orb-pink"></div>
+    <div class="neon-ambient-orb orb-gold"></div>
+  </div>
+
+  <!-- ========================================== -->
+  <!-- FLOATING LUXURY MUSIC PLAYER               -->
+  <!-- ========================================== -->
+  <div id="music-player-widget" class="glass-panel" title="Birthday Music Player">
+    <button id="music-play-btn" class="music-btn" aria-label="Play or Pause Music">
+      <i data-lucide="play"></i>
+    </button>
+    <div class="music-equalizer" id="music-equalizer">
+      <span class="eq-bar"></span>
+      <span class="eq-bar"></span>
+      <span class="eq-bar"></span>
+      <span class="eq-bar"></span>
+    </div>
+    <div class="music-info">
+      <span class="music-track-title" id="music-track-name">ஆழி சூழ்ந்த உலகிலே</span>
+      <span class="music-track-sub">இவன் அண்ணன் பாதி தந்தை மீதி ❤️</span>
+    </div>
+    <button id="music-mute-btn" class="music-btn" aria-label="Mute or Unmute Audio">
+      <i data-lucide="volume-2"></i>
+    </button>
+    <input type="range" id="music-volume-slider" class="music-volume-slider" min="0" max="1" step="0.05" value="0.7" title="Volume">
+    <button id="music-upload-btn" class="music-btn" title="Upload Custom Song">
+      <i data-lucide="upload"></i>
+    </button>
+    <input type="file" id="custom-audio-input" accept="audio/*" style="display:none;">
+  </div>
+
+  <!-- ========================================== -->
+  <!-- SECTION 2: WELCOME / HERO CELEBRATION      -->
+  <!-- ========================================== -->
+  <section id="hero-welcome">
+    <!-- Festive Animated Bunting Garland -->
+    <div class="festive-bunting-garland" aria-hidden="true">
+      <span class="bunting-flag flag-gold">★</span>
+      <span class="bunting-flag flag-purple">✦</span>
+      <span class="bunting-flag flag-blue">♥</span>
+      <span class="bunting-flag flag-pink">★</span>
+      <span class="bunting-flag flag-violet">✦</span>
+      <span class="bunting-flag flag-gold">♥</span>
+      <span class="bunting-flag flag-purple">★</span>
+      <span class="bunting-flag flag-blue">✦</span>
+      <span class="bunting-flag flag-pink">♥</span>
+      <span class="bunting-flag flag-gold">★</span>
+      <span class="bunting-flag flag-violet">✦</span>
+      <span class="bunting-flag flag-blue">★</span>
+    </div>
+
+    <!-- Celebration Ribbon Streamers -->
+    <div class="celebration-ribbon-streamer streamer-left" aria-hidden="true"></div>
+    <div class="celebration-ribbon-streamer streamer-right" aria-hidden="true"></div>
+
+    <!-- Floating Balloons Left Side -->
+    <div class="hero-balloons hero-balloons-left">
+      <div class="floating-balloon balloon-gold" style="animation-delay: 0s;">
+        <span class="balloon-string"></span>
+      </div>
+      <div class="floating-balloon balloon-purple" style="animation-delay: 2s;">
+        <span class="balloon-string"></span>
+      </div>
+      <div class="floating-balloon balloon-pink" style="animation-delay: 4s;">
+        <span class="balloon-string"></span>
+      </div>
+    </div>
+
+    <!-- Floating Balloons Right Side -->
+    <div class="hero-balloons hero-balloons-right">
+      <div class="floating-balloon balloon-blue" style="animation-delay: 1s;">
+        <span class="balloon-string"></span>
+      </div>
+      <div class="floating-balloon balloon-violet" style="animation-delay: 3s;">
+        <span class="balloon-string"></span>
+      </div>
+      <div class="floating-balloon balloon-gold" style="animation-delay: 5s;">
+        <span class="balloon-string"></span>
+      </div>
+    </div>
+
+    <div class="hero-content">
+      <div class="hero-badge-wrap">
+        <span class="hero-tag">
+          <i data-lucide="sparkles"></i> ROYAL MIDNIGHT BIRTHDAY CELEBRATION
+        </span>
+      </div>
+      <h1 class="hero-title neon-shimmer-text" id="hero-title">Something Special Is Waiting For You, Naveen...</h1>
+      <p class="hero-subtitle" id="hero-subtitle">A little surprise for someone who makes life special.</p>
+
+      <!-- 3D Floating Royal Gift Box -->
+      <div class="gift-box-wrapper" id="hero-gift-box" title="Click to Open Your Surprise!">
+        <div class="gift-box">
+          <div class="gift-lid">
+            <div class="gift-bow"></div>
+          </div>
+          <div class="gift-base">
+            <div class="gift-ribbon-v"></div>
+            <div class="gift-ribbon-h"></div>
+          </div>
+        </div>
+        <div class="gift-shadow-glow"></div>
+      </div>
+
+      <button id="hero-open-btn" class="btn-royal-neon">
+        <span>Open Your Surprise 🎁</span>
+        <i data-lucide="sparkles"></i>
+      </button>
+    </div>
+  </section>
+
+  <!-- ========================================== -->
+  <!-- MAIN NAVIGATION BAR                        -->
+  <!-- ========================================== -->
+  <nav id="main-nav">
+    <a href="#celebration-hub" class="nav-brand">
+      <span class="nav-crown">👑</span>
+      <span class="brand-text">Naveen's Birthday</span>
+    </a>
+    <ul class="nav-links">
+      <li><a href="#celebration-hub" class="nav-link">Celebration</a></li>
+      <li><a href="#birthday-countdown" class="nav-link">Countdown</a></li>
+      <li><a href="#memories-gallery" class="nav-link">Memories</a></li>
+      <li><a href="#brother-reasons" class="nav-link">Tribute</a></li>
+      <li><a href="#special-message" class="nav-link">Letter</a></li>
+      <li><a href="#birthday-cake-section" class="nav-link">Wish & Cake</a></li>
+      <li><a href="#final-surprise" class="nav-link">Finale</a></li>
+    </ul>
+  </nav>
+
+  <!-- ========================================== -->
+  <!-- MAIN CELEBRATION CONTENT                   -->
+  <!-- ========================================== -->
+  <main id="main-content">
+
+    <!-- ========================================== -->
+    <!-- SECTION 4: BIRTHDAY CELEBRATION SECTION   -->
+    <!-- ========================================== -->
+    <section id="celebration-hub" class="section-midnight-celebration">
+      <!-- Festive Animated Bunting Garland -->
+      <div class="festive-bunting-garland" aria-hidden="true">
+        <span class="bunting-flag flag-gold">★</span>
+        <span class="bunting-flag flag-purple">✦</span>
+        <span class="bunting-flag flag-blue">♥</span>
+        <span class="bunting-flag flag-pink">★</span>
+        <span class="bunting-flag flag-violet">✦</span>
+        <span class="bunting-flag flag-gold">♥</span>
+        <span class="bunting-flag flag-purple">★</span>
+        <span class="bunting-flag flag-blue">✦</span>
+        <span class="bunting-flag flag-pink">♥</span>
+        <span class="bunting-flag flag-gold">★</span>
+        <span class="bunting-flag flag-violet">✦</span>
+        <span class="bunting-flag flag-blue">★</span>
+      </div>
+
+      <!-- Celebration Ribbon Streamers -->
+      <div class="celebration-ribbon-streamer streamer-left" aria-hidden="true"></div>
+      <div class="celebration-ribbon-streamer streamer-right" aria-hidden="true"></div>
+
+      <!-- Ambient Section Balloons -->
+      <div class="section-balloons-bg">
+        <div class="floating-balloon balloon-purple" style="left: 8%; animation-delay: 1s;"></div>
+        <div class="floating-balloon balloon-gold" style="left: 22%; animation-delay: 4s;"></div>
+        <div class="floating-balloon balloon-pink" style="left: 78%; animation-delay: 2s;"></div>
+        <div class="floating-balloon balloon-blue" style="left: 90%; animation-delay: 5s;"></div>
+      </div>
+
+      <div class="celebration-banner-card glass-panel-neon">
+        <!-- Royal Hero Photo Badge for Naveen -->
+        <div class="celebration-hero-avatar-wrap">
+          <div class="celebration-hero-avatar">
+            <img src="assets/images/photo-1.jpg" alt="Naveen Birthday Portrait" />
+            <div class="hero-crown-badge">👑</div>
+          </div>
+        </div>
+
+        <span class="section-badge badge-celebration">
+          <i data-lucide="award"></i> TO MY GREATEST BLESSING
+        </span>
+        <h1 class="celebration-heading neon-shimmer-text" id="celebration-heading">
+          HAPPY BIRTHDAY, NAVEEN! 🎉
+        </h1>
+        <p class="celebration-subheading">DECEMBER 4TH • CELEBRATING AN EXTRAORDINARY SOUL</p>
+        <p class="celebration-quote" id="celebration-quote">
+          “Naveen, you have been my superhero without a cape, my partner-in-crime, and my lifelong anchor. Today is all about honoring you and the laughter, love, and light you bring to this world.”
+        </p>
+        <div class="celebration-actions">
+          <a href="#birthday-cake-section" class="btn-royal-neon">
+            <span>Make A Wish On The Cake 🎂</span>
+            <i data-lucide="sparkles"></i>
+          </a>
+          <a href="#special-message" class="btn-secondary-neon">
+            <span>Read Sibling Letter ❤️</span>
+            <i data-lucide="mail"></i>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================================== -->
+    <!-- SECTION 3: BIRTHDAY COUNTDOWN (NEON STAGE) -->
+    <!-- ========================================== -->
+    <section id="birthday-countdown" class="section-neon-stage">
+      <div class="stage-spotlights">
+        <div class="stage-beam beam-left"></div>
+        <div class="stage-beam beam-right"></div>
+      </div>
+
+      <div class="section-header">
+        <span class="section-badge badge-countdown">
+          <i data-lucide="calendar"></i> THE BIG MOMENT
+        </span>
+        <h2 class="section-title neon-shimmer-text">Countdown To December 4</h2>
+        <p class="section-subtitle">Counting every precious second until we celebrate the best brother in the universe.</p>
+      </div>
+
+      <!-- Special Day Banner (revealed if today is Dec 4) -->
+      <div id="cd-status-banner"></div>
+
+      <!-- Countdown Cards Grid -->
+      <div class="countdown-grid" id="countdown-cards">
+        <div class="countdown-card glass-panel-neon">
+          <div class="countdown-pod-glow"></div>
+          <div class="countdown-number" id="cd-days">00</div>
+          <div class="countdown-label">Days</div>
+        </div>
+        <div class="countdown-card glass-panel-neon">
+          <div class="countdown-pod-glow"></div>
+          <div class="countdown-number" id="cd-hours">00</div>
+          <div class="countdown-label">Hours</div>
+        </div>
+        <div class="countdown-card glass-panel-neon">
+          <div class="countdown-pod-glow"></div>
+          <div class="countdown-number" id="cd-minutes">00</div>
+          <div class="countdown-label">Minutes</div>
+        </div>
+        <div class="countdown-card glass-panel-neon">
+          <div class="countdown-pod-glow"></div>
+          <div class="countdown-number" id="cd-seconds">00</div>
+          <div class="countdown-label">Seconds</div>
+        </div>
+      </div>
+
+      <!-- Countdown Actions -->
+      <div class="countdown-actions">
+        <a href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=Happy+Birthday+Naveen!+🎂&dates=20261204T000000Z/20261204T235959Z&details=December+4th+Birthday+Celebration+for+Naveen!" target="_blank" rel="noopener noreferrer" class="btn-calendar-neon" title="Save Naveen's Birthday to Google Calendar">
+          <i data-lucide="calendar-plus"></i>
+          <span>Save Dec 4 to Calendar</span>
+        </a>
+        <a href="https://api.whatsapp.com/send?text=🎂%20Happy%20Birthday%20Naveen!%20December%204th%20Special%20Surprise%20Celebration%20Website!%20🎉" target="_blank" rel="noopener noreferrer" class="btn-whatsapp-neon" title="Share Birthday Greeting on WhatsApp">
+          <i data-lucide="share-2"></i>
+          <span>Share On WhatsApp</span>
+        </a>
+      </div>
+    </section>
+
+    <!-- ========================================== -->
+    <!-- SECTION 5: MEMORIES GLOWING SCRAPBOOK      -->
+    <!-- ========================================== -->
+    <section id="memories-gallery" class="section-glowing-gallery">
+      <div class="section-header">
+        <span class="section-badge badge-memories">
+          <i data-lucide="camera"></i> TIMELESS TREASURES
+        </span>
+        <h2 class="section-title neon-shimmer-text">Our Memories Scrapbook</h2>
+        <p class="section-subtitle">Moments frozen in time that remind me why having you as a brother is life's greatest gift.</p>
+      </div>
+
+      <div class="memories-grid" id="memories-grid">
+        <!-- Rendered dynamically by assets/js/gallery.js -->
+      </div>
+    </section>
+
+    <!-- ========================================== -->
+    <!-- SECTION: 6 REASONS WHY NAVEEN IS THE BEST  -->
+    <!-- ========================================== -->
+    <section id="brother-reasons" class="section-dreamy-particles">
+      <div class="section-header">
+        <span class="section-badge badge-tribute">
+          <i data-lucide="sparkles"></i> BROTHERHOOD TRIBUTE
+        </span>
+        <h2 class="section-title neon-shimmer-text">Why Naveen Is The Greatest Brother</h2>
+        <p class="section-subtitle">A few of the infinite reasons why you mean the absolute world to me.</p>
+      </div>
+
+      <div class="reasons-grid">
+        <div class="reason-card glass-panel-neon" title="Click to celebrate!">
+          <span class="reason-card-number">01</span>
+          <div class="reason-icon icon-shield">🛡️</div>
+          <h3 class="reason-title">The Fearless Protector</h3>
+          <p class="reason-desc">You've stood as an unbreakable shield and constant anchor. Knowing you have my back gives me strength every single day.</p>
+        </div>
+        <div class="reason-card glass-panel-neon" title="Click to celebrate!">
+          <span class="reason-card-number">02</span>
+          <div class="reason-icon icon-laugh">😂</div>
+          <h3 class="reason-title">King of Inside Jokes</h3>
+          <p class="reason-desc">Nobody gets my humor or makes me laugh until tears roll down my face like you do. Life is never boring with you around.</p>
+        </div>
+        <div class="reason-card glass-panel-neon" title="Click to celebrate!">
+          <span class="reason-card-number">03</span>
+          <div class="reason-icon icon-rocket">🚀</div>
+          <h3 class="reason-title">My Lifelong Role Model</h3>
+          <p class="reason-desc">Your dedication, grit, and work ethic inspire me constantly. Watching you succeed makes me the proudest sibling alive.</p>
+        </div>
+        <div class="reason-card glass-panel-neon" title="Click to celebrate!">
+          <span class="reason-card-number">04</span>
+          <div class="reason-icon icon-zap">⚡</div>
+          <h3 class="reason-title">Partner In Crime</h3>
+          <p class="reason-desc">From our earliest childhood adventures and secret mischief to conquering adulthood, every great story has you by my side.</p>
+        </div>
+        <div class="reason-card glass-panel-neon" title="Click to celebrate!">
+          <span class="reason-card-number">05</span>
+          <div class="reason-icon icon-wave">🌊</div>
+          <h3 class="reason-title">Calm in Every Storm</h3>
+          <p class="reason-desc">Whenever life gets crazy or stressful, your calm wisdom and reassuring words always put things back into perspective.</p>
+        </div>
+        <div class="reason-card glass-panel-neon" title="Click to celebrate!">
+          <span class="reason-card-number">06</span>
+          <div class="reason-icon icon-crown">👑</div>
+          <h3 class="reason-title">My Greatest Blessing</h3>
+          <p class="reason-desc">Of all the billions of people in the universe, having you as my brother is life's most precious gift. Happy Birthday, Naveen!</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================================== -->
+    <!-- SECTION 6: SPECIAL MESSAGE SECTION         -->
+    <!-- ========================================== -->
+    <section id="special-message" class="section-romantic-midnight">
+      <div class="section-header">
+        <span class="section-badge badge-letter">
+          <i data-lucide="heart"></i> STRAIGHT FROM THE SOUL
+        </span>
+        <h2 class="section-title neon-shimmer-text">A Message For Naveen ❤️</h2>
+        <p class="section-subtitle">A letter written with all the love, respect, and gratitude in my heart.</p>
+      </div>
+
+      <div class="letter-parchment-wrapper">
+        <div class="royal-wax-seal" title="Wax Sealed With Love">❤️</div>
+        <div class="letter-parchment glass-panel-neon">
+          <div class="letter-header">
+            <h3 class="letter-title">To My Dearest Naveen,</h3>
+            <span class="letter-date">December 4th • A Heartfelt Tribute</span>
+          </div>
+
+          <div class="letter-body">
+            <div id="letter-content">
+              <!-- Rendered with typewriter effect by assets/js/typewriter.js -->
+            </div>
+            <span class="letter-cursor" id="letter-cursor"></span>
+          </div>
+
+          <div class="letter-controls">
+            <button id="letter-play-pause-btn" class="btn-secondary-neon" title="Play or Pause Typing">
+              <i data-lucide="pause"></i>
+              <span>Pause</span>
+            </button>
+            <button id="letter-skip-btn" class="btn-secondary-neon" title="Reveal Entire Letter Immediately">
+              <i data-lucide="fast-forward"></i>
+              <span>Skip to End</span>
+            </button>
+            <button id="letter-replay-btn" class="btn-secondary-neon" title="Replay Typing Animation">
+              <i data-lucide="rotate-ccw"></i>
+              <span>Replay</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================================== -->
+    <!-- SECTION 7: INTERACTIVE 3D BIRTHDAY CAKE   -->
+    <!-- ========================================== -->
+    <section id="birthday-cake-section" class="section-party-lighting">
+      <div class="section-header">
+        <span class="section-badge badge-cake">
+          <i data-lucide="cake"></i> MAKE A SPECIAL WISH
+        </span>
+        <h2 class="section-title neon-shimmer-text">The Birthday Cake</h2>
+        <p class="section-subtitle">Close your eyes, make a silent wish for everything you desire, and blow out the candles!</p>
+      </div>
+
+      <div class="cake-stage" id="cake-stage">
+        <!-- Ambient Warm Candlelight Glow on Table -->
+        <div class="cake-ambient-glow"></div>
+
+        <div class="cake-3d" id="interactive-cake" title="Click on the cake to blow out candles!">
+          
+          <!-- Top Tier Topper & Realistic 3D Candles -->
+          <div class="candles-row">
+            <!-- Left Candle -->
+            <div class="cake-candle candle-left">
+              <div class="candle-stand"></div>
+              <div class="candle-wick"></div>
+              <div class="candle-flame">
+                <span class="flame-inner"></span>
+                <span class="flame-blue"></span>
+              </div>
+            </div>
+            <!-- Center Candle (Main) -->
+            <div class="cake-candle candle-center">
+              <div class="candle-stand"></div>
+              <div class="candle-wick"></div>
+              <div class="candle-flame">
+                <span class="flame-inner"></span>
+                <span class="flame-blue"></span>
+              </div>
+            </div>
+            <!-- Right Candle -->
+            <div class="cake-candle candle-right">
+              <div class="candle-stand"></div>
+              <div class="candle-wick"></div>
+              <div class="candle-flame">
+                <span class="flame-inner"></span>
+                <span class="flame-blue"></span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Chocolate Plaque for Naveen -->
+          <div class="cake-topper-plaque">
+            <span class="plaque-crown">👑</span>
+            <span class="plaque-text">Happy Birthday Naveen</span>
+          </div>
+
+          <!-- Glazed Fresh Strawberries with Golden Accents -->
+          <div class="cake-strawberries-ring">
+            <div class="strawberry-item berry-1">
+              <div class="strawberry-cone"></div>
+              <div class="strawberry-leaves"></div>
+            </div>
+            <div class="strawberry-item berry-2">
+              <div class="strawberry-cone"></div>
+              <div class="strawberry-leaves"></div>
+            </div>
+            <div class="strawberry-item berry-3">
+              <div class="strawberry-cone"></div>
+              <div class="strawberry-leaves"></div>
+            </div>
+            <div class="strawberry-item berry-4">
+              <div class="strawberry-cone"></div>
+              <div class="strawberry-leaves"></div>
+            </div>
+          </div>
+
+          <!-- TIER 3: TOP TIER (Royal Strawberry Vanilla Cream) -->
+          <div class="cake-tier tier-top-tier">
+            <div class="tier-ellipse-top">
+              <div class="frosting-glaze"></div>
+            </div>
+            <div class="tier-cylinder-body">
+              <div class="frosting-drips drips-top">
+                <span class="drip drip-t1"></span>
+                <span class="drip drip-t2"></span>
+                <span class="drip drip-t3"></span>
+                <span class="drip drip-t4"></span>
+                <span class="drip drip-t5"></span>
+                <span class="drip drip-t6"></span>
+                <span class="drip drip-t7"></span>
+              </div>
+              <div class="gold-accent-band"></div>
+            </div>
+            <div class="tier-rosettes-ring">
+              <span class="piped-swirl"></span>
+              <span class="piped-swirl"></span>
+              <span class="piped-swirl"></span>
+              <span class="piped-swirl"></span>
+              <span class="piped-swirl"></span>
+              <span class="piped-swirl"></span>
+            </div>
+          </div>
+
+          <!-- TIER 2: MIDDLE TIER (Lavender Velvet & Golden Caramel) -->
+          <div class="cake-tier tier-mid-tier">
+            <div class="tier-ellipse-top">
+              <div class="frosting-glaze"></div>
+            </div>
+            <div class="tier-cylinder-body">
+              <div class="frosting-drips drips-mid">
+                <span class="drip drip-m1"></span>
+                <span class="drip drip-m2"></span>
+                <span class="drip drip-m3"></span>
+                <span class="drip drip-m4"></span>
+                <span class="drip drip-m5"></span>
+                <span class="drip drip-m6"></span>
+                <span class="drip drip-m7"></span>
+                <span class="drip drip-m8"></span>
+              </div>
+              <div class="gold-filigree-band"></div>
+            </div>
+            <div class="tier-rosettes-ring">
+              <span class="piped-swirl"><i class="sugar-pearl"></i></span>
+              <span class="piped-swirl"><i class="sugar-pearl"></i></span>
+              <span class="piped-swirl"><i class="sugar-pearl"></i></span>
+              <span class="piped-swirl"><i class="sugar-pearl"></i></span>
+              <span class="piped-swirl"><i class="sugar-pearl"></i></span>
+              <span class="piped-swirl"><i class="sugar-pearl"></i></span>
+              <span class="piped-swirl"><i class="sugar-pearl"></i></span>
+              <span class="piped-swirl"><i class="sugar-pearl"></i></span>
+            </div>
+          </div>
+
+          <!-- TIER 1: BOTTOM TIER (Belgian Dark Chocolate & Royal Gold) -->
+          <div class="cake-tier tier-base-tier">
+            <div class="tier-ellipse-top">
+              <div class="frosting-glaze"></div>
+            </div>
+            <div class="tier-cylinder-body">
+              <div class="frosting-drips drips-base">
+                <span class="drip drip-b1"></span>
+                <span class="drip drip-b2"></span>
+                <span class="drip drip-b3"></span>
+                <span class="drip drip-b4"></span>
+                <span class="drip drip-b5"></span>
+                <span class="drip drip-b6"></span>
+                <span class="drip drip-b7"></span>
+                <span class="drip drip-b8"></span>
+                <span class="drip drip-b9"></span>
+                <span class="drip drip-b10"></span>
+              </div>
+              <div class="gold-filigree-band"></div>
+            </div>
+            <div class="tier-rosettes-ring border-bottom">
+              <span class="piped-swirl"><i class="sugar-pearl gold"></i></span>
+              <span class="piped-swirl"><i class="sugar-pearl gold"></i></span>
+              <span class="piped-swirl"><i class="sugar-pearl gold"></i></span>
+              <span class="piped-swirl"><i class="sugar-pearl gold"></i></span>
+              <span class="piped-swirl"><i class="sugar-pearl gold"></i></span>
+              <span class="piped-swirl"><i class="sugar-pearl gold"></i></span>
+              <span class="piped-swirl"><i class="sugar-pearl gold"></i></span>
+              <span class="piped-swirl"><i class="sugar-pearl gold"></i></span>
+              <span class="piped-swirl"><i class="sugar-pearl gold"></i></span>
+              <span class="piped-swirl"><i class="sugar-pearl gold"></i></span>
+            </div>
+          </div>
+
+          <!-- 3D Luxury Pedestal Stand -->
+          <div class="cake-pedestal">
+            <div class="pedestal-plate"></div>
+            <div class="pedestal-rim"></div>
+            <div class="pedestal-stem"></div>
+            <div class="pedestal-base"></div>
+          </div>
+
+          <!-- Realistic Soft Floor Drop Shadow -->
+          <div class="cake-floor-shadow"></div>
+        </div>
+      </div>
+
+      <!-- Action Buttons -->
+      <div style="margin-top: 24px;">
+        <button id="cake-blow-btn" class="btn-royal-neon">
+          <span>Make a Wish & Blow Candles 🕯️</span>
+          <i data-lucide="wind"></i>
+        </button>
+        <button id="cake-relight-btn" class="btn-secondary-neon" style="display:none;">
+          <span>Relight Candles 🕯️</span>
+          <i data-lucide="flame"></i>
+        </button>
+      </div>
+
+      <!-- Wish Granted Banner -->
+      <div class="cake-wish-banner glass-panel-neon" id="cake-wish-banner">
+        <h3 class="neon-shimmer-text">✨ May All Your Dreams Come True! ✨</h3>
+        <p>Your wish has been launched into the universe. May this upcoming year bring you boundless happiness, grand victories, peace of mind, and endless adventures!</p>
+      </div>
+    </section>
+
+    <!-- ========================================== -->
+    <!-- SECTION 9: FINAL SURPRISE & GRAND FINALE   -->
+    <!-- ========================================== -->
+    <section id="final-surprise" class="section-grand-finale">
+      <div class="finale-card glass-panel-neon">
+        <div class="finale-crown-wrapper">
+          <div class="finale-icon">👑</div>
+        </div>
+        <h2 class="finale-quote neon-shimmer-text">
+          “You Are Not Just My Brother, You Are One Of My Biggest Blessings.”
+        </h2>
+        <p class="finale-subtext">
+          Thank you for every laugh, every lesson, and for always being someone I can look up to. May your path ahead be radiant, joyful, and filled with triumph.
+        </p>
+        <div class="finale-buttons">
+          <button id="celebrate-again-btn" class="btn-royal-neon">
+            <span>Celebrate Again 🎊</span>
+            <i data-lucide="sparkles"></i>
+          </button>
+          <button id="send-love-btn" class="btn-secondary-neon">
+            <span>Send Sibling Love ❤️</span>
+            <i data-lucide="heart"></i>
+          </button>
+          <a href="https://api.whatsapp.com/send?text=🎂%20Happy%20Birthday%20Naveen!%20December%204th%20Special%20Surprise%20Celebration%20Website!%20🎉" target="_blank" rel="noopener noreferrer" class="btn-secondary-neon" title="Share on WhatsApp">
+            <span>Share on WhatsApp 📲</span>
+            <i data-lucide="share-2"></i>
+          </a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ========================================== -->
+  <!-- LIGHTBOX MODAL                             -->
+  <!-- ========================================== -->
+  <div id="memory-lightbox" class="lightbox-modal">
+    <div class="lightbox-dialog glass-panel-neon">
+      <button class="lightbox-close" id="lightbox-close-btn" aria-label="Close Lightbox">
+        <i data-lucide="x"></i>
+      </button>
+      <div class="lightbox-image-box">
+        <img id="lightbox-image" src="" alt="Memory Photo" />
+      </div>
+      <div class="lightbox-details">
+        <div>
+          <span class="lightbox-tag" id="lightbox-tag">CHAPTER</span>
+          <h3 class="lightbox-title neon-shimmer-text" id="lightbox-title">Memory Title</h3>
+          <p class="lightbox-caption" id="lightbox-caption">Memory Caption</p>
+          <p class="lightbox-story" id="lightbox-story">Full heartfelt story.</p>
+        </div>
+        <div class="lightbox-actions">
+          <button class="lightbox-like-btn" id="lightbox-like-btn">
+            <i data-lucide="heart"></i>
+            <span>Love This</span>
+          </button>
+          <div style="display:flex; align-items:center; gap:12px;">
+            <button class="lightbox-nav-btn" id="lightbox-prev-btn" title="Previous Photo">
+              <i data-lucide="chevron-left"></i>
+            </button>
+            <span id="lightbox-counter" style="color:var(--neon-blue); font-size:0.85rem; font-weight:600;">1 / 10</span>
+            <button class="lightbox-nav-btn" id="lightbox-next-btn" title="Next Photo">
+              <i data-lucide="chevron-right"></i>
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ========================================== -->
+  <!-- FOOTER                                     -->
+  <!-- ========================================== -->
+  <footer>
+    <div class="footer-content">
+      <p>Crafted with endless love & pride for Naveen • December 4th Celebration</p>
+      <p style="margin-top: 8px; font-size: 0.82rem; color: var(--text-secondary);">
+        Royal Midnight Neon Edition • Tap <a href="#celebration-hub" class="neon-link">Celebration</a> to revisit anytime
+      </p>
+    </div>
+  </footer>
+
+  <!-- ========================================== -->
+  <!-- JAVASCRIPT MODULES                         -->
+  <!-- ========================================== -->
+  <script src="assets/js/config.js"></script>
+  <script src="assets/js/audio.js"></script>
+  <script src="assets/js/particles.js"></script>
+  <script src="assets/js/fireworks.js"></script>
+  <script src="assets/js/balloons.js"></script>
+  <script src="assets/js/countdown.js"></script>
+  <script src="assets/js/gallery.js"></script>
+  <script src="assets/js/typewriter.js"></script>
+  <script src="assets/js/cake.js"></script>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>
