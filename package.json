@@ -3,9 +3,8 @@
   "version": "1.0.0",
   "description": "Midnight Luxury Birthday Surprise Website for my beloved brother (December 4)",
   "scripts": {
-    "build": "echo 'Static site ready'",
-    "start": "node server.js",
-    "serve": "node server.js"
+    "start": "node scripts/server.js",
+    "serve": "node scripts/server.js"
   },
   "keywords": [
     "birthday-surprise",
