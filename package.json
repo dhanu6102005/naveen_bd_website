@@ -4,6 +4,7 @@
   "description": "Midnight Luxury Birthday Surprise Website for my beloved brother (December 4)",
   "main": "server.js",
   "scripts": {
+    "build": "echo 'Static site ready'",
     "start": "node server.js",
     "serve": "node server.js"
   },
